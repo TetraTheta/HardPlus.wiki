@@ -1,4 +1,3 @@
-# Creeper Charge
 All creepers within certain range of the player will be charged.
 
 ## Permission

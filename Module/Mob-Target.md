@@ -1,4 +1,3 @@
-# Mob Target
 Every hostile mob within certain radius of the player will target the player, even if the mob cannot see the player.  
 Only way to prevent this is getting Invisible effect with no armor wearing.
 

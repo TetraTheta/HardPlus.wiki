@@ -1,4 +1,3 @@
-# Cold Damage
 If the player is holding specific item(s) in their inventory (or offhand), he will take `FREEZE` damage. This can even kill the player.
 
 Here is the list of the item.

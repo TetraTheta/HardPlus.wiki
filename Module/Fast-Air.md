@@ -1,4 +1,3 @@
-# Fast Air
 The player's air gauge decreases very fast.
 
 ## Permission

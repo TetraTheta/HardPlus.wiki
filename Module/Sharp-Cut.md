@@ -1,4 +1,3 @@
-# Sharp Cut
 If the player runs or jumps while holding sharp tools, he will get damage.
 
 ## Permission

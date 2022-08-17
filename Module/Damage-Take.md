@@ -1,4 +1,3 @@
-# Damage Take
 The player will take more damage than usual, multiplied by certain value with specific condition.
 
 ## Permission

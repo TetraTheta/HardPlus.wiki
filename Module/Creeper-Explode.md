@@ -1,4 +1,3 @@
-# Creeper Explode
 If the player get close to a creeper, it will explode without fuse.
 
 ## Permission

@@ -1,4 +1,3 @@
-# Uncooked Poison
 If the player eats uncooked food, he will get poisoned.
 
 Here is the list of uncooked food.

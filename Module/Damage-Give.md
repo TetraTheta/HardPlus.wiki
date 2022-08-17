@@ -1,4 +1,3 @@
-# Damage Give
 The damage that the player is inflicting is reduced.
 
 ## Permission

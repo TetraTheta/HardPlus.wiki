@@ -1,4 +1,3 @@
-# Hunger Debuff
 If the player gets hungry, he will get debuff too.
 
 Here is the list of debuff would be applied to the hungry player.
