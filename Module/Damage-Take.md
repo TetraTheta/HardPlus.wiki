@@ -19,3 +19,8 @@ All damage multipleir must have value betwwen `1` and `100`.
   * `module.damage-take.modifier.mob.hostile.skeleton` (`2.5`): Applied when the player is taking damage from Skeleton-like mob.  
     This includes Wither Skeleton too!
   * `module.damage-take.modifier.mob.hostile.enderman` (`2.5`): Applied when the player is taking damage from Enderman.
+
+## Video
+Due to the limitation of GitLab Wiki, you must visit YouTube video link.  
+Click the image below to visit YouTube page.  
+[![PLACEHOLDER](http://img.youtube.com/vi/Lzxb_6cSUg4/0.jpg)](https://www.youtube.com/watch?v=Lzxb_6cSUg4 "Damage Take")

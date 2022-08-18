@@ -13,3 +13,8 @@ Here is the list of debuff would be applied to the hungry player.
 
   * `module.hunger-debuff.food-level` (`6`): Determins when the player gets debuff.  
     Default(`6`) means the player will get debuff when food bar (meat icon) is below 3.
+
+## Video
+Due to the limitation of GitLab Wiki, you must visit YouTube video link.  
+Click the image below to visit YouTube page.  
+[![PLACEHOLDER](http://img.youtube.com/vi/nuqxz9Bi0T0/0.jpg)](https://www.youtube.com/watch?v=nuqxz9Bi0T0 "Hunger Debuff")
