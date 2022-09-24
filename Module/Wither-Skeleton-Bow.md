@@ -11,6 +11,10 @@ Level of these enchantments/effect can be configurable.
 
 ## Config
   * `module.wither-skeleton-bow.enable` (`true`): If enabled, Wither Skeleton Bow module will work.
+  * `module.wither-skeleton-bow.spawn-chance` (`50`): Spawn chance of Wither Skeleton with Bow.
+  * `module.wither-skeleton-bow.bow.damage-level` (`3`): Power enchantment level of the bow. Default will be 'Power 3'.
+  * `module.wither-skeleton-bow.bow.knockback-level` (`2`): Punch enchantment level of the bow. Default will be 'Punch 2'.
+  * `module.wither-skeleton-bow.arrow.wither-level` (`0`): Amplifier of Wither effect. Default will be 'Wither 1'.
 
 ## Video
 Due to the limitation of GitLab Wiki, you must visit YouTube video link.  
