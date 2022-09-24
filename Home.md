@@ -6,6 +6,12 @@ This is home page of HardPlus wiki.
 In this wiki, **Player** is referring online player with proper permission.  
 HardPlus won't work at all by default. You have to assign permissions to each players or groups.
 
+## Warning
+Due to the limitation of how certain modules work, here are the aspects that cannot be 'turned off' or 'permission-based'.  
+Check out these pages for more details.
+
+  * [Wither Skeleton Bow](Module/Wither-Skeleton-Bow.md)
+
 ## Permission List
 Here is full list of permissions. For a detailed explanation, head to document of each module.
 
@@ -25,6 +31,7 @@ Here is full list of permissions. For a detailed explanation, head to document o
   * `hardplus.no-water`
   * `hardplus.sharp-cut`
   * `hardplus.uncooked-poison`
+  * `hardplus.wither-skeleton-bow`
 
 ## Config
 Each module can be globally on/off.
