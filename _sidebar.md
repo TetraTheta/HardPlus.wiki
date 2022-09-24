@@ -16,4 +16,4 @@
     * [No Water](Module/No-Water)
     * [Sharp Cut](Module/Sharp-Cut)
     * [Uncooked Poison](Module/Uncooked-Poison)
-    * [Wither Skeleton Bow](Module/Wither-Skeleton-Bow.md)
+    * [Wither Skeleton Bow](Module/Wither-Skeleton-Bow)
