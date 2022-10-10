@@ -1,5 +1,3 @@
-# HardPlus
-
 This is home page of HardPlus wiki.
 
 ## Terms
