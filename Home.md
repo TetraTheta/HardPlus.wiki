@@ -10,7 +10,7 @@ HardPlus won't work at all by default. You have to assign permissions to each pl
 Due to the limitation of how certain modules work, here are the aspects that cannot be 'turned off' or 'permission-based'.  
 Check out these pages for more details.
 
-  * [Wither Skeleton Bow](Module/Wither-Skeleton-Bow)
+  * [Wither Skeleton Bow](Wither-Skeleton-Bow)
 
 ## Permission List
 Here is full list of permissions. For a detailed explanation, head to document of each module.

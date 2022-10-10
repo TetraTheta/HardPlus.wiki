@@ -15,6 +15,6 @@ Here is the list of the item.
   * `module.cold-damage.enable` (`true`): If enabled, Cold Damage module will work.
 
 ## Video
-Due to the limitation of GitLab Wiki, you must visit YouTube video link.  
+Due to the limitation of GitHub Wiki, you must visit YouTube video link.  
 Click the image below to visit YouTube page.  
 [![PLACEHOLDER](http://img.youtube.com/vi/DdwR9RYJ3Do/0.jpg)](https://www.youtube.com/watch?v=DdwR9RYJ3Do "Cold Damage")
