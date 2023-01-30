@@ -1,12 +1,15 @@
-If the player get close to a creeper, it will explode without fuse.
+If the player gets close to a creeper, it will explode without a fuse.
 
-## Permission
+# Permission
+
 `hardplus.creeper-explode`
 
-## Config
-  * `module.creeper-explode.radius` (`2.5`): Define the distance between the player and the creeper for exploding.
+# Config
 
-## Video
-Due to the limitation of GitHub Wiki, you must visit YouTube video link.  
-Click the image below to visit YouTube page.  
+* `module.creeper-explode.radius` (`2.5`): Define the distance to explode between the player and the creeper.
+
+# Video
+
+Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.  
+Click the image below to visit the YouTube page.  
 [![PLACEHOLDER](http://img.youtube.com/vi/sdNsnz6eBw0/0.jpg)](https://www.youtube.com/watch?v=sdNsnz6eBw0 "Creeper Explode")

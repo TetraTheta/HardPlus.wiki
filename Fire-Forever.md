@@ -1,9 +1,11 @@
-The fire caught on the player won't extinguish naturally. The player must enter water to extinguish fire on him.
+The fire that caught on the player won't extinguish naturally. To put out the fire, the player must enter water.
 
-## Permission
+# Permission
+
 `hardplus.fire-forever`
 
-## Video
-Due to the limitation of GitHub Wiki, you must visit YouTube video link.  
-Click the image below to visit YouTube page.  
+# Video
+
+Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.  
+Click the image below to visit the YouTube page.  
 [![PLACEHOLDER](http://img.youtube.com/vi/EGauM6KWirc/0.jpg)](https://www.youtube.com/watch?v=EGauM6KWirc "Fire Forever")

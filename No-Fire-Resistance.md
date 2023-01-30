@@ -1,9 +1,11 @@
-The player cannot get Fire Resistance effect on him.
+The player is unable to gain the Fire Resistance effect.
 
-## Permission
+# Permission
+
 `hardplus.no-fire-resistance`
 
-## Video
-Due to the limitation of GitHub Wiki, you must visit YouTube video link.  
-Click the image below to visit YouTube page.  
+# Video
+
+Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.  
+Click the image below to visit the YouTube page.  
 [![PLACEHOLDER](http://img.youtube.com/vi/jtchRghi7AA/0.jpg)](https://www.youtube.com/watch?v=jtchRghi7AA "No Fire Resistance")

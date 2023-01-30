@@ -1,9 +1,11 @@
-The player cannot inflict critical damage. The player still sees critical effect in his screen, but the actual damage dealt is same as normal damage.
+The player cannot inflict critical damage. The player still sees a critical effect on his screen, but the actual damage dealt is the same as normal damage.
 
-## Permission
+# Permission
+
 `hardplus.damage-critical`
 
-## Video
-Due to the limitation of GitHub Wiki, you must visit YouTube video link.  
-Click the image below to visit YouTube page.  
+# Video
+
+Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.  
+Click the image below to visit the YouTube page.  
 [![PLACEHOLDER](http://img.youtube.com/vi/oCB4KMGZMnU/0.jpg)](https://www.youtube.com/watch?v=oCB4KMGZMnU "Damage Critical")
