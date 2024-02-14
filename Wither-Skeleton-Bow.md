@@ -4,7 +4,7 @@ These enchantments and effects have a configurable level.
 # Warning
 
 * Due to the limitations of how this module works, players without permission can be attacked by Wither Skeleton with a Bow.
-* According to [this wiki article](https://minecraft.fandom.com/wiki/Wither_Skeleton#Behavior), those Wither Skeletons will set fire to any player who is hit, regardless of permissions.
+* According to [this wiki article](https://minecraft.wiki/w/Wither_Skeleton#Behavior), those Wither Skeletons will set fire to any player who is hit, regardless of permissions.
 * Since the bow itself is enchanted with the Punch enchantment, non-HP players will be knocked back too.
 
 # Permission
