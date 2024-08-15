@@ -5,12 +5,10 @@ This is the home page of the HardPlus wiki.
 In this wiki, "player" refers to an authorized online player.  
 HardPlus won't work at all by default. You have to assign permissions to each player or group.
 
-## Warning
-
-Due to the limitations of how certain modules work, here are the aspects that cannot be "turned off" or "permission-based".
-Check out these pages for more details.
-
-* [Wither Skeleton Bow](Wither-Skeleton-Bow)
+> [!WARNING]
+> Due to the limitations of how certain modules work, there are some aspects that cannot be "turned off" or "permission-based".  
+> Check out these pages for more details.
+> * [Wither Skeleton Bow](Wither-Skeleton-Bow)
 
 # Permission List
 
@@ -29,6 +27,7 @@ Here is the full list of permissions. For a detailed explanation, head to the do
 * `hardplus.lava-death`
 * `hardplus.mob-target`
 * `hardplus.no-fire-resistance`
+* `hardplus.no-passive-health-regen`
 * `hardplus.no-sweep`
 * `hardplus.no-water`
 * `hardplus.sharp-cut`
