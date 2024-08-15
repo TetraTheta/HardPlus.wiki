@@ -13,6 +13,7 @@
   * [Lava Death](lava-death)
   * [Mob Target](mob-target)
   * [No Fire Resistance](no-fire-resistance)
+  * [No Passive Health Regen](no-passive-health-regen)
   * [No Sweep](no-sweep)
   * [No Water](no-water)
   * [Sharp Cut](sharp-cut)
