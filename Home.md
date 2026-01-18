@@ -2,7 +2,7 @@ This is the home page of the HardPlus wiki.
 
 # Terms
 
-In this wiki, "player" refers to an authorized online player.  
+In this wiki, "player" refers to an authorized online player.<br>
 HardPlus won't work at all by default. You have to assign permissions to each player or group.
 
 > [!WARNING]
@@ -40,7 +40,7 @@ With configuration, each module can be turned on/off globally.
 
 * `module.<module name>.enable`: If set to `false`, the module won't work at all. Default is `true`.
 
-Some modules have config keys like `module.<module name>.timer.delay` and `module.<module name>.timer.period`.  
+Some modules have config keys like `module.<module name>.timer.delay` and `module.<module name>.timer.period`.<br>
 These values are for timers, so do not change them unless you notice a performance impact on your server!
 
 * `module.<module name>.timer.delay`: How long should the timer wait to work after HardPlus is loaded, in ticks.

@@ -1,8 +1,10 @@
 If the player runs or jumps while holding sharp tools, he will take damage.
 
-# Permission
+# Permission & WorldGuard Flag
 
-`hardplus.sharp-cut`
+| Permission           | WorldGuard Flag      |
+|----------------------|----------------------|
+| `hardplus.sharp-cut` | `hardplus-sharp-cut` |
 
 # Config
 
@@ -14,6 +16,6 @@ If the player runs or jumps while holding sharp tools, he will take damage.
 
 # Video
 
-Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.  
-Click the image below to visit the YouTube page.  
+Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.<br>
+Click the image below to visit the YouTube page.<br>
 [![PLACEHOLDER](http://img.youtube.com/vi/sJqk3Tl8wng/0.jpg)](https://www.youtube.com/watch?v=sJqk3Tl8wng "Sharp Cut")

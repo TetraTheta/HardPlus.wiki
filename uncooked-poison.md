@@ -10,9 +10,11 @@ The following is a list of uncooked foods.
 * Raw Cod
 * Raw Salmon
 
-# Permission
+# Permission & WorldGuard Flag
 
-`hardplus.uncooked-poison`
+| Permission                 | WorldGuard Flag            |
+|----------------------------|----------------------------|
+| `hardplus.uncooked-poison` | `hardplus-uncooked-poison` |
 
 # Config
 
@@ -20,6 +22,6 @@ The following is a list of uncooked foods.
 
 # Video
 
-Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.  
-Click the image below to visit the YouTube page.  
+Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.<br>
+Click the image below to visit the YouTube page.<br>
 [![PLACEHOLDER](http://img.youtube.com/vi/8ZensguPnKU/0.jpg)](https://www.youtube.com/watch?v=8ZensguPnKU "Uncooked Poison")

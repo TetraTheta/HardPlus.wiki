@@ -8,9 +8,11 @@ Here is the list of the item.
 * Snow Block
 * Snowball
 
-# Permission
+# Permission & WorldGuard Flag
 
-`hardplus.cold-damage`
+| Permission             | WorldGuard Flag        |
+|------------------------|------------------------|
+| `hardplus.cold-damage` | `hardplus-cold-damage` |
 
 # Config
 
@@ -18,6 +20,6 @@ Here is the list of the item.
 
 # Video
 
-Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.  
-Click the image below to visit the YouTube page.  
+Due to the limitations of GitHub Wiki, you must visit the YouTube video link to watch the demonstration video.<br>
+Click the image below to visit the YouTube page.<br>
 [![PLACEHOLDER](http://img.youtube.com/vi/DdwR9RYJ3Do/0.jpg)](https://www.youtube.com/watch?v=DdwR9RYJ3Do "Cold Damage")
