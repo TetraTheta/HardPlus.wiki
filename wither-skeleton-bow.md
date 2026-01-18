@@ -2,8 +2,8 @@ A withered skeleton has a 50% (configurable) chance of spawning with a bow encha
 These enchantments and effects have a configurable level.
 
 > [!CAUTION]
-> Due to the limitations of how this module works, players without permission can be attacked by Wither Skeleton with a Bow.
-> According to [this wiki article](https://minecraft.wiki/w/Wither_Skeleton#Behavior), those Wither Skeletons will set fire to any player who is hit, regardless of permissions.
+> Due to the limitations of how this module works, players without permission can be attacked by Wither Skeleton with a Bow.<br>
+> According to [this wiki article](https://minecraft.wiki/w/Wither_Skeleton#Behavior), those Wither Skeletons will set fire to any player who is hit, regardless of permissions.<br>
 > Since the bow itself is enchanted with the Punch enchantment, non-HardPlus players will be knocked back too.
 
 # Permission & WorldGuard Flag
