@@ -10,29 +10,29 @@ HardPlus won't work at all by default. You have to assign permissions to each pl
 > Check out these pages for more details.
 > * [Wither Skeleton Bow](Wither-Skeleton-Bow)
 
-# Permission List
+# Permission & WorldGuard Flag List
 
-Here is the full list of permissions. For a detailed explanation, head to the document for each module.
-
-* `hardplus.cold-damage`
-* `hardplus.creeper-charge`
-* `hardplus.creeper-explode`
-* `hardplus.damage-critical`
-* `hardplus.damage-give`
-* `hardplus.damage-take`
-* `hardplus.dangerous-nether-chest`
-* `hardplus.fast-air`
-* `hardplus.fire-forever`
-* `hardplus.hunger-debuff`
-* `hardplus.lava-death`
-* `hardplus.mob-target`
-* `hardplus.no-fire-resistance`
-* `hardplus.no-passive-health-regen`
-* `hardplus.no-sweep`
-* `hardplus.no-water`
-* `hardplus.sharp-cut`
-* `hardplus.uncooked-poison`
-* `hardplus.wither-skeleton-bow`
+| #                       | Permission                         | WorldGuard Flag                    |
+|-------------------------|------------------------------------|------------------------------------|
+| Cold Damage             | `hardplus.cold-damage`             | `hardplus-cold-damage`             |
+| Creeper Charge          | `hardplus.creeper-charge`          | `hardplus-creeper-charge`          |
+| Creeper Explode         | `hardplus.creeper-explode`         | `hardplus-creeper-explode`         |
+| Damage Critical         | `hardplus.damage-critical`         | `hardplus-damage-critical`         |
+| Damage Give             | `hardplus.damage-give`             | `hardplus-damage-give`             |
+| Damage Take             | `hardplus.damage-take`             | `hardplus-damage-take`             |
+| Dangerous Nether Chest  | `hardplus.dangerous-nether-chest`  | `hardplus-dangerous-nether-chest`  |
+| Fast Air                | `hardplus.fast-air`                | `hardplus-fast-air`                |
+| Fire Forever            | `hardplus.fire-forever`            | `hardplus-fire-forever`            |
+| Hunger Debuff           | `hardplus.hunger-debuff`           | `hardplus-hunger-debuff`           |
+| Lava Death              | `hardplus.lava-death`              | `hardplus-lava-death`              |
+| Mob Target              | `hardplus.mob-target`              | `hardplus-mob-target`              |
+| No Fire Resistance      | `hardplus.no-fire-resistance`      | `hardplus-no-fire-resistance`      |
+| No Passive Health Regen | `hardplus.no-passive-health-regen` | `hardplus-no-passive-health-regen` |
+| No Sweep                | `hardplus.no-sweep`                | `hardplus-no-sweep`                |
+| No Water                | `hardplus.no-water`                | `hardplus-no-water`                |
+| Sharp Cut               | `hardplus.sharp-cut`               | `hardplus-sharp-cut`               |
+| Uncooked Poison         | `hardplus.uncooked-poison`         | `hardplus-uncooked-poison`         |
+| Wither Skeleton Bow     | `hardplus.wither-skeleton-bow`     | `hardplus-wither-skeleton-bow`     |
 
 # Config
 
