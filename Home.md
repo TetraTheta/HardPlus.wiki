@@ -5,7 +5,7 @@ This is the home page of the HardPlus wiki.
 In this wiki, "player" refers to an authorized online player.<br>
 HardPlus won't work at all by default. You have to assign permissions to each player or group.
 
-> [!WARNING]
+> [!CAUTION]
 > Due to the limitations of how certain modules work, there are some aspects that cannot be "turned off" or "permission-based".  
 > Check out these pages for more details.
 > * [Wither Skeleton Bow](Wither-Skeleton-Bow)
