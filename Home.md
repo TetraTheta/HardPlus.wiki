@@ -12,27 +12,27 @@ HardPlus won't work at all by default. You have to assign permissions to each pl
 
 # Permission & WorldGuard Flag List
 
-| #                                                     | Permission                         | WorldGuard Flag                    |
-|-------------------------------------------------------|------------------------------------|------------------------------------|
-| [Cold Damage](../cold-damage)                         | `hardplus.cold-damage`             | `hardplus-cold-damage`             |
-| [Creeper Charge](../creeper-charge)                   | `hardplus.creeper-charge`          | `hardplus-creeper-charge`          |
-| [Creeper Explode](../creeper-explode)                 | `hardplus.creeper-explode`         | `hardplus-creeper-explode`         |
-| [Damage Critical](../damage-critical)                 | `hardplus.damage-critical`         | `hardplus-damage-critical`         |
-| [Damage Give](../damage-give)                         | `hardplus.damage-give`             | `hardplus-damage-give`             |
-| [Damage Take](../damage-take)                         | `hardplus.damage-take`             | `hardplus-damage-take`             |
-| [Dangerous Nether Chest](../dangerous-nether-chest)   | `hardplus.dangerous-nether-chest`  | `hardplus-dangerous-nether-chest`  |
-| [Fast Air](../fast-air)                               | `hardplus.fast-air`                | `hardplus-fast-air`                |
-| [Fire Forever](../fire-forever)                       | `hardplus.fire-forever`            | `hardplus-fire-forever`            |
-| [Hunger Debuff](../hunger-debuff)                     | `hardplus.hunger-debuff`           | `hardplus-hunger-debuff`           |
-| [Lava Death](../lava-death)                           | `hardplus.lava-death`              | `hardplus-lava-death`              |
-| [Mob Target](../mob-target)                           | `hardplus.mob-target`              | `hardplus-mob-target`              |
-| [No Fire Resistance](../no-fire-resistance)           | `hardplus.no-fire-resistance`      | `hardplus-no-fire-resistance`      |
-| [No Passive Health Regen](../no-passive-health-regen) | `hardplus.no-passive-health-regen` | `hardplus-no-passive-health-regen` |
-| [No Sweep](../no-sweep)                               | `hardplus.no-sweep`                | `hardplus-no-sweep`                |
-| [No Water](../no-water)                               | `hardplus.no-water`                | `hardplus-no-water`                |
-| [Sharp Cut](../sharp-cut)                             | `hardplus.sharp-cut`               | `hardplus-sharp-cut`               |
-| [Uncooked Poison](../uncooked-poison)                 | `hardplus.uncooked-poison`         | `hardplus-uncooked-poison`         |
-| [Wither Skeleton Bow](../wither-skeleton-bow)         | `hardplus.wither-skeleton-bow`     | `hardplus-wither-skeleton-bow`     |
+| #                                                  | Permission                         | WorldGuard Flag                    |
+|----------------------------------------------------|------------------------------------|------------------------------------|
+| [Cold Damage](cold-damage)                         | `hardplus.cold-damage`             | `hardplus-cold-damage`             |
+| [Creeper Charge](creeper-charge)                   | `hardplus.creeper-charge`          | `hardplus-creeper-charge`          |
+| [Creeper Explode](creeper-explode)                 | `hardplus.creeper-explode`         | `hardplus-creeper-explode`         |
+| [Damage Critical](damage-critical)                 | `hardplus.damage-critical`         | `hardplus-damage-critical`         |
+| [Damage Give](damage-give)                         | `hardplus.damage-give`             | `hardplus-damage-give`             |
+| [Damage Take](damage-take)                         | `hardplus.damage-take`             | `hardplus-damage-take`             |
+| [Dangerous Nether Chest](dangerous-nether-chest)   | `hardplus.dangerous-nether-chest`  | `hardplus-dangerous-nether-chest`  |
+| [Fast Air](fast-air)                               | `hardplus.fast-air`                | `hardplus-fast-air`                |
+| [Fire Forever](fire-forever)                       | `hardplus.fire-forever`            | `hardplus-fire-forever`            |
+| [Hunger Debuff](hunger-debuff)                     | `hardplus.hunger-debuff`           | `hardplus-hunger-debuff`           |
+| [Lava Death](lava-death)                           | `hardplus.lava-death`              | `hardplus-lava-death`              |
+| [Mob Target](mob-target)                           | `hardplus.mob-target`              | `hardplus-mob-target`              |
+| [No Fire Resistance](no-fire-resistance)           | `hardplus.no-fire-resistance`      | `hardplus-no-fire-resistance`      |
+| [No Passive Health Regen](no-passive-health-regen) | `hardplus.no-passive-health-regen` | `hardplus-no-passive-health-regen` |
+| [No Sweep](no-sweep)                               | `hardplus.no-sweep`                | `hardplus-no-sweep`                |
+| [No Water](no-water)                               | `hardplus.no-water`                | `hardplus-no-water`                |
+| [Sharp Cut](sharp-cut)                             | `hardplus.sharp-cut`               | `hardplus-sharp-cut`               |
+| [Uncooked Poison](uncooked-poison)                 | `hardplus.uncooked-poison`         | `hardplus-uncooked-poison`         |
+| [Wither Skeleton Bow](wither-skeleton-bow)         | `hardplus.wither-skeleton-bow`     | `hardplus-wither-skeleton-bow`     |
 
 # Config
 
