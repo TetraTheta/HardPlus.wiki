@@ -12,6 +12,8 @@ HardPlus won't work at all by default. You have to assign permissions to each pl
 
 # Permission & WorldGuard Flag List
 
+Please note that WorldGuard Flag takes precedence over permission. Even if the player doesn't have HardPlus permission, when he enters area where WorldGuard flags are in effect, he will take effect of corresponding HardPlus module.
+
 | #                                                  | Permission                         | WorldGuard Flag                    |
 |----------------------------------------------------|------------------------------------|------------------------------------|
 | [Cold Damage](cold-damage)                         | `hardplus.cold-damage`             | `hardplus-cold-damage`             |
