@@ -9,6 +9,7 @@
   * [Dangerous Nether Chest](dangerous-nether-chest)
   * [Fast Air](fast-air)
   * [Fire Forever](fire-forever)
+  * [Hard Water](hard-water)
   * [Hunger Debuff](hunger-debuff)
   * [Lava Death](lava-death)
   * [Mob Target](mob-target)
