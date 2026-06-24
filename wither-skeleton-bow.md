@@ -1,10 +1,6 @@
-A withered skeleton has a 50% (configurable) chance of spawning with a bow enchanted with flame, power, and punch. They will also fire an arrow with a withering effect.<br>
-These enchantments and effects have a configurable level.
-
-> [!CAUTION]
-> Due to the limitations of how this module works, players without permission can be attacked by Wither Skeleton with a Bow.<br>
-> According to [this wiki article](https://minecraft.wiki/w/Wither_Skeleton#Behavior), those Wither Skeletons will set fire to any player who is hit, regardless of permissions.<br>
-> Since the bow itself is enchanted with the Punch enchantment, non-HardPlus players will be knocked back too.
+When a Wither Skeleton spawns near an HP Player, it has a 50% (configurable) chance of spawning as a bow-armed Wither Skeleton.<br>
+Its bow is enchanted with flame, power, and punch, and its arrows apply the Wither effect. These enchantments and effects have configurable levels.<br>
+The Wither Skeleton uses the bow only while targeting an HP Player. If it targets anything else, it switches back to a stone sword.
 
 # Permission & WorldGuard Flag
 
@@ -15,7 +11,7 @@ These enchantments and effects have a configurable level.
 # Config
 
 * `module.wither-skeleton-bow.enable` (`true`): If enabled, Wither Skeleton Bow module will work.
-* `module.wither-skeleton-bow.spawn-chance` (`50`): Spawn chance of Wither Skeleton with Bow.
+* `module.wither-skeleton-bow.spawn-chance` (`50`): Spawn chance of a bow-armed Wither Skeleton when it spawns near an HP Player.
 * `module.wither-skeleton-bow.bow.damage-level` (`3`): Power enchantment level of the bow. Default will be 'Power 3'.
 * `module.wither-skeleton-bow.bow.knockback-level` (`2`): Punch enchantment level of the bow. Default will be 'Punch 2'.
 * `module.wither-skeleton-bow.arrow.wither-level` (`0`): Amplifier of Wither effect. Default will be 'Wither 1'.
