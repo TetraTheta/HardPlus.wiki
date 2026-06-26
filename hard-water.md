@@ -1,4 +1,4 @@
-Players take fall damage when they hit water at a high enough speed after falling far enough.
+Players take fall damage when they hit water after falling far enough.
 
 # Permission & WorldGuard Flag
 
@@ -10,9 +10,7 @@ Players take fall damage when they hit water at a high enough speed after fallin
 
 * `module.hard-water.minimum-fall-distance` (`8`): The minimum fall distance required to trigger fall damage in water.<br>
   The value must be between `4` and `100`.
-* `module.hard-water.minimum-velocity` (`0.4`): The minimum vertical velocity required to trigger fall damage in water.<br>
-  The value must be between `0.4` and `2.0`.
-* `module.hard-water.modifier` (`1`): The modifier will be multiplied by the player's water impact velocity.<br>
+* `module.hard-water.modifier` (`1`): The modifier will be multiplied by the player's unsafe fall distance.<br>
   The value must be between `0.0` and `20.0`.
 
 # Video
